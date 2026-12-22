@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Student Registration</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="registration-container">
+      <h2>Student Registration</h2>
+
+      <form action="login.html" method="post">
+
+        <div class="form-group">
+          <label>Full Name</label>
+          <input
+            type="text"
+            name="fullName"
+            id="name"
+            placeholder="Enter your full name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Age</label>
+          <input
+            type="number"
+            name="age"
+            id="age"
+            placeholder="Enter your age"
+            min="1"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Mobile Number</label>
+          <input
+            type="tel"
+            name="mobile"
+            id="mobile"
+            placeholder="Enter 10-digit mobile number"
+            pattern="[0-9]{10}"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Email Address</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Enter your email address"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Select Subjects</label>
+
+          <div class="subjects">
+            <label class="subject-option">
+              <input type="checkbox" name="subjects" value="Java" />
+              Java
+            </label>
+
+            <label class="subject-option">
+              <input type="checkbox" name="subjects" value="Python" />
+              Python
+            </label>
+
+            <label class="subject-option">
+              <input type="checkbox" name="subjects" value="SQL" />
+              SQL
+            </label>
+
+            <label class="subject-option">
+              <input type="checkbox" name="subjects" value="Spring Boot" />
+              Spring Boot
+            </label>
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button type="submit" class="register-btn">Register Now</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+
+    <h1 id="disname"></h1>
+    <h1 id="disage"></h1>
+    <h1 id="dismobile"></h1>
+    <h1 id="disname"></h1>
+
+    <script src="script.js">
+        
+    </script>
+  </body>
+</html>
